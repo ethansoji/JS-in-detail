@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="Demo"></h1>
+    <h1 id="Demo2"></h1>
+    <script>
+
+        var word="I love Football"
+        var search=word.search("love")
+        document.getElementById("Demo").innerHTML=search
+        var replace=word.replace("Football","Coding")
+        document.getElementById("Demo2").innerHTML=replace
+        var x=10
+        var y=20
+        var z= String (x)+String(y)
+        document.getElementById("Demo2").innerHTML=z
+        var add=(a,b)=>a+b
+        console.log(add(3,2))
+    </script>
+</body>
+</html>
